@@ -1,7 +1,7 @@
-# ILYA'S – SERVICE AUTO
+# ILYES – SERVICE AUTO
 
-موقع تعريفي لورشة **ILYA'S – SERVICE AUTO** — توازي العجلات وصيانة وإصلاح أنظمة التعليق والتوجيه.
-المؤسس: **إلياس بوداقي** — برج الكيفان، الجزائر العاصمة.
+موقع تعريفي لورشة **ILYES – SERVICE AUTO** — توازي العجلات، صيانة التعليق، موازنة العجلات، الإطارات، الفرامل والكردان.
+المؤسس: **إلياس بوداقي بن عمر** — برج الكيفان، الجزائر العاصمة.
 
 - الموقع الحي: https://djabercoder-creator.github.io/ilyas-service-auto/
 - الهاتف: `+213 652 53 89 80`
@@ -14,8 +14,21 @@ index.html                 هيكل الصفحة (نصوص افتراضية لل
 assets/css/styles.css      التصميم (داكن + أصفر ورشة + أحمر، RTL، mobile-first)
 assets/js/config.js        كل المحتوى القابل للتعديل
 assets/js/app.js           منطق الصفحة (يعتمد على config.js)
-assets/img/                الشعار، صور الخدمات، صورة الورشة، صورة المشاركة، الأيقونة
+assets/img/                الشعار، صور الخدمات، صورة قطع الغيار، صورة المشاركة، الأيقونة
 ```
+
+## الخدمات والصور
+
+| الخدمة | الصورة |
+| --- | --- |
+| التعليق والتوازي (Kit suspension & Parallélisme) | `service-suspension.jpg` |
+| موازنة العجلات (Équilibrage) | `service-equilibrage.jpg` |
+| تركيب وتثبيت الإطارات (Montage des pneus) | `service-pneus.jpg` |
+| أقمشة الفرامل (Plaquettes de frein) | `service-freins.jpg` |
+| إصلاح الكردان (Réparation Cardan) | `service-cardan.jpg` |
+| خدمات سريعة (Service rapide) | `service-rapide.jpg` |
+
+صورة قسم «قطع نتعامل معها» تُضبط من `partsImage` في `config.js` (حاليًا `og.jpg`)، والشعار المستعمل أعلى الصفحة هو `brand.logo` (`logo.jpg`).
 
 ## تعديل المحتوى
 
@@ -29,6 +42,7 @@ assets/img/                الشعار، صور الخدمات، صورة ال�
 | `stats` | الأرقام الثلاثة أعلى الصفحة |
 | `about` | نص «من نحن» والنقاط |
 | `services` | بطاقات الخدمات (صورة، بديل الصورة، الاسم الفرنسي، العنوان، الوصف) |
+| `partsImage` | صورة قسم القطع الميكانيكية |
 | `parts` | القطع التي تتعامل معها الورشة |
 | `values` | «ما يميزنا» |
 | `labels` | كل العناوين والأزرار الثابتة |

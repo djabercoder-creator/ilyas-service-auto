@@ -1,5 +1,5 @@
-/* ============================================================================
-   ILYA'S – SERVICE AUTO — التصميم
+﻿/* ============================================================================
+   ILYES – SERVICE AUTO — التصميم
    هوية داكنة (فحمي) مع أصفر ورشة وأحمر. عربي، RTL، mobile-first.
    ========================================================================== */
 
@@ -492,6 +492,23 @@ ul {
   pointer-events: none;
 }
 
+.hero-media.is-logo {
+  padding: 12px;
+}
+
+.hero-media.is-logo img {
+  aspect-ratio: 760 / 450;
+  object-fit: contain;
+}
+
+.hero-media.is-logo::after {
+  display: none;
+}
+
+.hero-media.is-logo .hero-media-tag {
+  display: none;
+}
+
 .hero-media-tag {
   position: absolute;
   z-index: 1;
@@ -769,7 +786,7 @@ ul {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 880 / 414;
+  aspect-ratio: 1100 / 517;
   object-fit: cover;
   border-radius: 10px;
 }
@@ -822,12 +839,35 @@ ul {
 /* ------------------------------------------------------------------ PARTS */
 .parts-panel {
   display: grid;
-  gap: 16px;
+  gap: 18px;
   margin-block-start: 24px;
-  padding: clamp(20px, 3.4vw, 28px);
+  padding: clamp(18px, 3.4vw, 26px);
   border: 1px solid var(--line);
   border-radius: 22px;
   background: linear-gradient(180deg, rgba(245, 196, 0, 0.07), rgba(255, 255, 255, 0.015));
+}
+
+.parts-media {
+  margin: 0;
+  padding: 6px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 18px 38px -28px rgba(0, 0, 0, 0.9);
+}
+
+.parts-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  border-radius: 11px;
+}
+
+.parts-body {
+  display: grid;
+  gap: 16px;
+  align-content: center;
 }
 
 .parts-copy h3 {
@@ -1154,6 +1194,13 @@ ul {
   }
 }
 
+@media (min-width: 720px) {
+  .parts-panel {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: center;
+  }
+}
+
 @media (min-width: 880px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
@@ -1169,11 +1216,6 @@ ul {
     grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.8fr);
     gap: clamp(32px, 5vw, 56px);
     align-items: start;
-  }
-
-  .parts-panel {
-    grid-template-columns: minmax(220px, 0.72fr) minmax(0, 1.28fr);
-    align-items: center;
   }
 
   .values-grid {

@@ -1,5 +1,5 @@
-/* ============================================================================
-   ILYA'S – SERVICE AUTO — منطق الصفحة
+﻿/* ============================================================================
+   ILYES – SERVICE AUTO — منطق الصفحة
    يعتمد على assets/js/config.js لكل المحتوى.
    ========================================================================== */
 (function () {
@@ -50,6 +50,7 @@
     $$("[data-address]").forEach(function (n) { n.textContent = CFG.contact.address; });
     $$("[data-phone]").forEach(function (n) { n.textContent = CFG.contact.phoneDisplay || CFG.contact.phone; });
     $$("[data-logo]").forEach(function (img) { if (CFG.brand.logo) img.src = CFG.brand.logo; });
+    $$("[data-parts-image]").forEach(function (img) { if (CFG.partsImage) img.src = CFG.partsImage; });
 
     $$("[data-call]").forEach(function (link) { link.href = telHref(CFG.contact.phone); });
     $$("[data-call-label]").forEach(function (n) { n.textContent = CFG.labels.call; });
@@ -128,8 +129,8 @@
       var img = document.createElement("img");
       img.src = service.image;
       img.alt = service.alt || service.title;
-      img.width = 880;
-      img.height = 414;
+      img.width = 1100;
+      img.height = 517;
       img.loading = "lazy";
       img.decoding = "async";
       media.appendChild(img);
