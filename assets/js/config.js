@@ -92,7 +92,7 @@ window.SITE = {
     sinceLabel: "منذ",
     experienceLabel: "خبرة شخصية منذ",
     servicesKicker: "خدماتنا",
-    servicesTitle: "تخصصنا في التعليق والتوجيه",
+    servicesTitle: "توازي العجلات والتعليق والتوجيه",
     partsTitle: "قطع نتعامل معها",
     partsText: "نفحص ونصون ونستبدل العديد من القطع، مثل:",
     aboutKicker: "من نحن",
